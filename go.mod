@@ -8,8 +8,8 @@ require (
 	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 	github.com/openmcp-project/controller-utils v0.35.0
-	github.com/openmcp-project/openmcp-operator/api v1.4.6
-	github.com/openmcp-project/openmcp-operator/lib v1.4.6
+	github.com/openmcp-project/openmcp-operator/api v1.5.0
+	github.com/openmcp-project/openmcp-operator/lib v1.5.0
 	github.com/openmcp-project/platform-service-quota/api v1.2.5
 	github.com/spf13/cobra v1.10.2
 	k8s.io/api v0.37.3
@@ -110,7 +110,7 @@ require (
 	k8s.io/klog/v2 v2.140.0 // indirect
 	k8s.io/kube-openapi v0.0.0-20260721132016-d427ff9ee9ad // indirect
 	k8s.io/streaming v0.37.3 // indirect
-	k8s.io/utils v0.0.0-20261023123148-ca04ba58ecab // indirect
+	k8s.io/utils v0.0.0-20261203222508-229abab9d2c4 // indirect
 	sigs.k8s.io/apiserver-network-proxy/konnectivity-client v0.36.0 // indirect
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 // indirect
 	sigs.k8s.io/randfill v1.0.0 // indirect
